@@ -44,7 +44,7 @@
   },
   "dependencies": {
     "@semantic-release/error": "^4.0.0",
-    "@sentry/cli": "^3.6.2",
+    "@sentry/cli": "^4.0.1",
     "execa": "^10.1.0"
   },
   "devDependencies": {
